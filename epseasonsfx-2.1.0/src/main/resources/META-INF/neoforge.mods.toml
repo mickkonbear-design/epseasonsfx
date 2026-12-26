@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="epseasonsfx"
+version="2.1.0"
+displayName="Season Effects"
+
+[[dependencies.epseasonsfx]]
+modId="sereneseasons"
+type="required"
+ordering="AFTER"
